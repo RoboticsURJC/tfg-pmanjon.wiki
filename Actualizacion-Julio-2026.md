@@ -1,5 +1,4 @@
-Investigación anterior:
-## 📚 Estado del Arte y Marco Teórico
+## Investigación anterior:
 
 ### 1. Evolución y Vanguardia en Detección de Caídas
 * **[Algoritmos clásicos de detección (2015 - ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S1877050915023777)**
@@ -43,7 +42,7 @@ Investigación anterior:
 
 ---
 
-## 🛠️ Metodología: Estrategia de Reducción de Costes
+### 🛠️ Metodología: Estrategia de Reducción de Costes
 
 A continuación se exponen los pasos y principios técnicos aplicados para replicar y optimizar las soluciones manteniendo el presupuesto mínimo:
 
