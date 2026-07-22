@@ -5,8 +5,8 @@
 * [[Estudio del Arte|Estudio-del-Arte]]
 
 ### ⚙️ 2. Desarrollo Técnico
-* [[Diseño Hardware|Hardware]]
-* [[Arquitectura Software|Software]]
+* [[Diseño Hardware|Diseño-Hardware]]
+* [[Arquitectura Software|Arquitectura-Software]]
 
 ### 📅 3. Cuaderno de Bitácora
 * [[Julio 2026: Definición del Proyecto y Estado del Arte|Actualizacion-Julio-2026]]
