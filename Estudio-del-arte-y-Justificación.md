@@ -1,3 +1,4 @@
+# 3 líneas investigadas:
 ## Tecnologías de detección de caídas
 La detección automática de caídas constituye una de las principales líneas de investigación dentro de los sistemas de asistencia a personas mayores. Diversos estudios recientes muestran que las soluciones basadas en sensores portables, sensores ambientales y sistemas híbridos permiten detectar caídas con elevados niveles de precisión. Las revisiones más recientes indican además que las arquitecturas híbridas, combinando sensores corporales y sensores ambientales, ofrecen resultados superiores frente a sistemas basados en un único tipo de sensor.
 
