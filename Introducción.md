@@ -7,3 +7,13 @@ Este trabajo pretende analizar estas tecnologías y explorar el diseño de una s
 
 ## Motivación
 Entré en robótica con la idea de mejorar la calidad de vida de las personas más vulnerables, hacer que su vida fuese más llevadera y equitativa, las soluciones que hay hoy en día tienen un coste muy elevado, espero de este proyecto estar un paso más cerca de mi objetivo.
+
+## Objetivos
+* **Objetivo General:** Diseñar y prototipar una solución wearable de bajo coste.
+* **Objetivos Específicos:**
+  1. Recrear la solución de forma asequible.
+  2. Mejorar la calidad de vida de personas mayores y dependientes.
+  3. Evaluar e integrar sensores inerciales y biométricos.
+
+## Metodología
+Fases esperables del proyecto: investigación, selección del tema, selección de componentes, desarrollo/mejora del firmware/software, pruebas de validación y conclusiones.
