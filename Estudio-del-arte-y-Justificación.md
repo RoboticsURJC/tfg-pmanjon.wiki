@@ -26,3 +26,11 @@ Por este motivo, se plantea el estudio y posible desarrollo de una solución wea
 3. Vrančić, A. et al. (2024). [The Role of Smart Homes in Providing Care for Older Adults: A Systematic Literature Review from 2010 to 2023](https://journalmetrics.org/...). *Smart Cities*.
 4. [Wearable AI for On-Device Frailty Assessment](https://journalmetrics.org/...). *Nature Communications* (2025).
 5. McDaniel, L. et al. (2025). [Aging With Artificial Intelligence: How Technology Enhances Older Adults' Health and Independence](https://mjl.clarivate.com/...). *Journals of Gerontology Series A*.
+
+| Artículo | Revista | Año | Indexación WoS | Cuartil | JIF |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Wearable AI for On-Device Frailty Assessment | Nature Communications | 2025 | SCIE | Q1 | 18.1 |
+| Aging With Artificial Intelligence: How Technology Enhances Older Adults' Health and Independence | Journals of Gerontology Series A | 2025 | SCIE / SSCI | Q1-Q2 según categoría | 4.6 |
+| Fall Detection and Prevention Technologies for Older Adults: A Scoping Review | Innovation in Aging | 2025 | SCIE/SSCI | Q1 | 6.2 |
+| The Role of Smart Homes in Providing Care for Older Adults | Smart Cities | 2024 | ESCI WOS | Q1 | 6.6 |
+| Fall Detection in Elderly People: A Systematic Review of Ambient Assisted Living and Smart Home-Related Technology Performance | Sensors | 2025 | SCIE | Q2 | 4.0 |
