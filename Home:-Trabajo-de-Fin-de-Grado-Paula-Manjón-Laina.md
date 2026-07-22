@@ -1,5 +1,3 @@
-# Trabajo de Fin de Grado Paula Manjón Laina
-
 ## 📑 Índice del Proyecto
 
 ### 🧭 1. Marco Teórico y Objetivos
