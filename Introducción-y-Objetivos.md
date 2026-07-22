@@ -1,5 +1,3 @@
-# Introducción y Objetivos
-
 ## Introducción
 El envejecimiento de la población y el aumento del número de personas en situación de dependencia plantean nuevos desafíos para los sistemas sanitarios y de atención domiciliaria. En este contexto, las tecnologías de asistencia, los dispositivos portátiles (*wearables*) y los sistemas de monitorización inteligente están adquiriendo un papel fundamental para mejorar la autonomía, la seguridad y la calidad de vida de las personas mayores. [[mjl.clarivate.com]](https://mjl.clarivate.com/...), [[journalmetrics.org]](https://journalmetrics.org/...)
 
