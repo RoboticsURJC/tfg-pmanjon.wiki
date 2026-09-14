@@ -10,3 +10,4 @@
 
 ### 📅 3. Cuaderno de Bitácora
 * [[Julio 2026: Definición del Proyecto y Estado del Arte|Actualizacion-Julio-2026]]
+* [[Septiembre 2026: Definición del Proyecto y Estado del Arte|Actualizacion-Septiembre-2026]]
