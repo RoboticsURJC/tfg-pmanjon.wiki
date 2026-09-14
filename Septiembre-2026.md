@@ -37,3 +37,28 @@ El registro diario de tomas (accesible desde el Modo Admin) no se basará única
 * Se integrará un **sensor (posiblemente infrarrojo)** en la bandeja de recogida.
 * Una vez dispensada la medicación, el código del ESP32 esperará la confirmación del sensor. 
 * Solo cuando el sensor detecte que la mano ha retirado las pastillas, el sistema anotará la toma como "Completada". Si transcurre un tiempo límite sin recogida, el sistema generará una alerta y registrará la toma como "Olvidada".
+
+## 💰 3. Análisis de Viabilidad Económica (Presupuesto)
+
+El modelo original estableció un límite presupuestario de 50€ para garantizar su accesibilidad, logrando finalmente un coste inferior a 30€ al adquirir los componentes en plataformas económicas[cite: 1]. Para asegurar que esta actualización sigue la misma filosofía de robótica de bajo coste[cite: 1], se ha realizado el siguiente análisis de impacto económico:
+
+### 3.1. Componentes Reaprovechados (Coste Extra = 0€)
+El rediseño matricial es altamente eficiente porque hereda y exprime al máximo la arquitectura electrónica del TFG base:
+* **Microcontrolador y Pantalla:** Se mantiene el uso del ESP32-2432S028 con la pantalla táctil TFT integrada.
+* **Sistema de Avisos:** Se reutiliza el altavoz de 4 ohmios y 3W para emitir los mensajes sonoros.
+* **Controlador de Motores:** La placa de circuito impreso (PCB) original incluye un controlador PWM PCA9685. Este componente es vital para el ahorro, ya que soporta hasta 16 canales por defecto, permitiendo controlar los 14 motores de la nueva matriz sin necesidad de comprar drivers o placas de expansión adicionales.
+
+### 3.2. Nuevos Componentes (Incremento Estimado)
+Para implementar la matriz de 14 depósitos, la autenticación y el bucle cerrado, se requiere la siguiente inversión adicional (estimación basada en proveedores de bajo coste):
+* **13 Servomotores adicionales:** El diseño original utilizaba un único servomotor SG90 para accionar el trinquete. Al pasar a 14 dispensadores independientes, se deben sumar 13 unidades (~1,50€ - 2,00€/ud): **+ 20€ - 26€**.
+* **Módulo NFC (ej. RC522) + Tags (Tarjetas/Llaveros):** Hardware necesario para la identificación segura de múltiples usuarios. **+ 3€ - 5€**.
+* **Sensor Infrarrojo (IR) genérico:** Para detectar la retirada de la pastilla en la bandeja central. **+ 1€ - 2€**.
+* **Material PLA adicional:** La impresión 3D de la matriz de tolvas requerirá más filamento PLA que el carrusel del modelo original. **+ 3€ - 5€**.
+
+### 📊 Conclusión del Presupuesto
+
+* **Coste del modelo original:** ~30€.
+* **Incremento estimado por la actualización:** ~27€ - 38€.
+* **Coste Total Estimado del Nuevo Modelo:** **~57€ - 68€**.
+
+Aunque el rediseño eleva el precio final ligeramente por encima del límite original de 50€ indicado en la memoria base, **sigue siendo un sistema  asequible** teniendo en cuenta que abarcará hasta N usuarios con dolencias similares. Conseguir un dispensador automatizado multiusuario, con seguridad criptográfica como es el NFC, validación de toma por hardware con el sensor IR y 14 depósitos a granel independientes por menos de 70€, mantiene intacta la filosofía de impacto social y bajo coste del proyecto original.
