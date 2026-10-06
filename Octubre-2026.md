@@ -19,4 +19,57 @@ Inquietudes/problemas: privacidad y datos; movimiento de usuarios entre mesas; t
 Ideas/soluciones: bbdd interna, no queremos datos de pacientes, se manejan en local; movimiento de usuarios entre mesas; gestionable desde al interfaz del pastillero además de colocando/quitando el/los pastilleros incorrectos; se usaba un método rudimentario, si pudiésemos añadir un método por pastillero que se pueda colocar pequeñas fundas de nitrilo entre las prensas que es hipoalergénico para evitar al trazabilidad entre trituración de pastilla y pastilla, pero facilitando esa funcionalidad; compacto, pensé en algo como el cambio de discos de los maleteros de los coches antiguos; un pistón que empuja el compartimento.
 *Nos dejaron un blister vacío circular para investigar*
 
+# 📊 Análisis Comparativo y Requerimientos de Producto
 
+**Fecha de reunión:** Martes, 6 de octubre  
+**Contexto:** Reunión preliminar para definir las necesidades del prototipo según el tipo de instalación (Centro de Día vs. Residencia).
+
+---
+
+## 🔍 Conclusión Principal
+Las necesidades operativas y de dispensación de medicación entre un **Centro de Día** y una **Residencia** presentan diferencias sustanciales que afectan directamente al diseño del dispositivo.
+
+---
+
+## ⚖️ Tabla Comparativa de Requerimientos
+
+| Criterio | 🏥 Centro de Día | 🏡 Residencia |
+| :--- | :--- | :--- |
+| **Capacidad / Usuarios** | ~30 personas | ~60 personas (1 enfermera a cargo) |
+| **Distribución de Mesas** | Mesas de 5 personas (dinámicas) | Mesas de 3-4 personas (dinámicas) |
+| **Días Operativos** | 5 días / semana (Lunes a Viernes) | 7 días / semana (Lunes a Domingo) |
+| **Tomas Diarias** | **3 tomas:** Desayuno, 12:30, Comida | **4 tomas:** Desayuno, Comida, Cena, Noche |
+| **Origen del Pastillero** | Dosificado por la familia o farmacia | Dosificado por la farmacia |
+| **Gestión de Sobrantes** | Devolución íntegra a las familias al final de semana | Gestión interna continua |
+| **Recepción de Medicación**| Los lunes llega la medicación semanal | Flujo continuo semanal/diario |
+| **Desafíos Específicos** | • Evitar alarmas molestas<br>• Precio asequible<br>• Control de sobrantes semanales | • Reducción del tamaño del dispositivo<br>• Necesidad de triturar pastillas<br>• Mecanismo rápido de dispensación |
+
+---
+
+## 💡 Inquietudes y Soluciones Propuestas
+
+### 🛡️ Propuestas Transversales (Comunes a Ambos Centros)
+* **Privacidad y Protección de Datos:** 
+  * BBDD en local dentro del dispositivo.
+  * No se almacenan datos personales sensibles de pacientes.
+* **Movilidad entre Mesas:**
+  * Reasignación ágil de usuarios desde la propia interfaz interactiva del pastillero.
+  * Gestión física al colocar o retirar pastilleros detectados como incorrectos.
+
+---
+
+### 🏥 Soluciones para Centro de Día
+* **Notificaciones Silenciosas:** Sin alarmas sonoras molestas. Alerta visual en ordenador 5–10 minutos antes de terminar la franja horaria para asegurar la toma a tiempo.
+* **Gestión de Sobrantes:** Agrupación de excedentes al final de semana para entrega a familias, acompañados de un informe de incidencias por día y motivo.
+* **Integración del Blíster:** Uso de blíster lineal de tamaño estándar provisto por el centro, insertado íntegramente en el dispositivo para garantizar manipulación mínima.
+* **Asequibilidad:** Enfoque de producción de bajo coste para facilitar la adopción por parte de las familias.
+
+---
+
+### 🏡 Soluciones para Residencia
+* **Mecanismo de Dispensación:** Diseño compacto inspirado en el cambiador de CD lineal/carrusel de maleteros antiguos, accionado por un pistón que empuja el compartimento.
+* **Módulo de Triturado Seguro:** Sistema de triturado que integra fundas desechables de nitrilo hipoalergénico entre prensas, evitando la contaminación cruzada entre pacientes.
+
+---
+
+📌 **Material de prueba disponible:** Blíster circular vacío (entregado para investigación de volumen y mecanismo).
