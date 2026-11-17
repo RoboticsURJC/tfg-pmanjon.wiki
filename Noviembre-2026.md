@@ -7,7 +7,7 @@ Martes 17 de noviembre
 Se me pidió elaborar un **documento técnico** con la idea, un prototipo conceptual, los inconvenientes y los siguientes pasos, maquetado en la plantilla LaTeX de TFG/TFM de la URJC. Al analizar los dos pastilleros me di cuenta de que **son la misma matriz de 7 días × 4 tomas (28 celdas)**: lo único que cambia es la geometría. Por eso he decidido **no elegir un centro, sino diseñar un único mecanismo con una base común y dos variantes**, una circular para la Residencia y otra rectangular para el Centro de Día.
 
 📄 **Documento técnico (PDF):** [documento_tecnico_TFG.pdf](https://github.com/RoboticsURJC/tfg-pmanjon/blob/main/Docs/documento-tecnico/documento_tecnico_TFG.pdf)
-📁 **Código fuente LaTeX:** [Docs/documento-tecnico/latex](https://github.com/RoboticsURJC/tfg-pmanjon/tree/main/Docs/documento-tecnico/latex)
+📁 **Código fuente LaTeX:** [Docs/documento-tecnico/latex.zip](https://github.com/RoboticsURJC/tfg-pmanjon/tree/main/Docs/documento-tecnico/latex)
 
 ---
 
