@@ -11,7 +11,7 @@ Mi tutor revisó el documento técnico y me hizo dos indicaciones:
 Además, me recomendó **preguntar a las trabajadoras sociales** qué opción les parece más útil.
  
 📄 **Documento técnico (PDF):** [documento_tecnico_TFG_v2.pdf](https://github.com/RoboticsURJC/tfg-pmanjon/blob/main/Docs/documento-tecnico/documento_tecnico_TFG_v2.pdf)
-📁 **Código fuente LaTeX:** [Docs/documento-tecnico/documento_tecnico_latex.zip](https://github.com/RoboticsURJC/tfg-pmanjon/tree/main/Docs/documento-tecnico/latex)
+📁 **Código fuente LaTeX:** [Docs/documento-tecnico/documento_tecnico_latex.zip](https://github.com/RoboticsURJC/tfg-pmanjon/tree/main/Docs/documento-tecnico/documento_tecnico_latex)
  
 ---
  
