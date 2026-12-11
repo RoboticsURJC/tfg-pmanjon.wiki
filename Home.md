@@ -13,3 +13,4 @@
 * [[Septiembre 2026: Definición del Proyecto y Estado del Arte|Actualizacion-Septiembre-2026]]
 * [[Octubre 2026: Visitas y decisiones |Actualizacion-Octubre-2026]]
 * [[Noviembre 2026: Documento técnico y primeros pasos|Actualizacion-Noviembre-2026]]
+* [[Diciembre 2026: Documento técnico resumido, correos y decisiones|Actualizacion-Diciembre-2026]]
